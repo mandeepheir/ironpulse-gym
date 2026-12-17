@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IronPulse Fitness | Build Your Strongest Self</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="logo">IRON<span>PULSE</span></div>
+    <nav class="nav-links">
+      <a href="#programs">Programs</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a href="#contact" class="btn-primary">Free Trial</a>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-content">
+      <p class="badge">Open Daily • 5:00 AM – 11:00 PM</p>
+      <h1>Train Hard.<br />Stay <span>Unstoppable.</span></h1>
+      <p class="subtitle">
+        Modern strength equipment, certified coaches, and high-energy group classes
+        designed to get you real results.
+      </p>
+      <div class="hero-buttons">
+        <a href="#contact" class="btn-primary">Claim 3-Day Free Pass</a>
+        <a href="#pricing" class="btn-secondary">View Memberships</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Programs Section -->
+  <section id="programs" class="section">
+    <h2 class="section-title">Our <span>Programs</span></h2>
+    <p class="section-subtitle">Choose the training style that fits your goals.</p>
+
+    <div class="grid-3">
+      <div class="card">
+        <h3>Strength &amp; Lifting</h3>
+        <p>Free weights, squat racks, and progressive overload plans to build real muscle and power.</p>
+      </div>
+      <div class="card">
+        <h3>HIIT &amp; Conditioning</h3>
+        <p>High-energy 45-minute circuit classes designed to burn fat and boost stamina.</p>
+      </div>
+      <div class="card">
+        <h3>Personal Training</h3>
+        <p>1-on-1 coaching with custom workout and nutrition plans tailored to your body.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing Section -->
+  <section id="pricing" class="section">
+    <h2 class="section-title">Simple <span>Pricing</span></h2>
+    <p class="section-subtitle">No hidden fees. Cancel anytime.</p>
+
+    <div class="billing-toggle">
+      <button id="monthlyBtn" class="toggle-btn active">Monthly</button>
+      <button id="yearlyBtn" class="toggle-btn">Yearly (Save 20%)</button>
+    </div>
+
+    <div class="grid-3">
+      <div class="card price-card">
+        <div>
+          <h3>Starter</h3>
+          <div class="price" data-monthly="$29" data-yearly="$23">$29<span>/mo</span></div>
+          <ul>
+            <li>Full Gym Floor Access</li>
+            <li>Locker Room &amp; Showers</li>
+            <li>Free Fitness Assessment</li>
+          </ul>
+        </div>
+        <a href="#contact" class="btn-secondary">Choose Starter</a>
+      </div>
+
+      <div class="card price-card featured">
+        <span class="popular-tag">Most Popular</span>
+        <div>
+          <h3>Pro</h3>
+          <div class="price" data-monthly="$49" data-yearly="$39">$49<span>/mo</span></div>
+          <ul>
+            <li>Everything in Starter</li>
+            <li>Unlimited Group Classes</li>
+            <li>2 Guest Passes / Month</li>
+          </ul>
+        </div>
+        <a href="#contact" class="btn-primary">Choose Pro</a>
+      </div>
+
+      <div class="card price-card">
+        <div>
+          <h3>Elite</h3>
+          <div class="price" data-monthly="$89" data-yearly="$71">$89<span>/mo</span></div>
+          <ul>
+            <li>Everything in Pro</li>
+            <li>4 Personal Training Sessions</li>
+            <li>Custom Nutrition Plan</li>
+          </ul>
+        </div>
+        <a href="#contact" class="btn-secondary">Choose Elite</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact / Free Pass Section -->
+  <section id="contact" class="section">
+    <h2 class="section-title">Claim Your <span>3-Day Free Pass</span></h2>
+    <p class="section-subtitle">Drop your details and our team will reach out to schedule your first session.</p>
+
+    <form id="trialForm" class="contact-form">
+      <input type="text" id="name" placeholder="Your Full Name" required />
+      <input type="email" id="email" placeholder="Your Email Address" required />
+      <input type="tel" id="phone" placeholder="Phone / WhatsApp Number" required />
+      <button type="submit" class="btn-primary">Get My Free Pass</button>
+      <p id="formMessage" class="form-message"></p>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="logo">IRON<span>PULSE</span></div>
+    <p>Open Daily • 5:00 AM – 11:00 PM | Built as a demo landing page</p>
+    <p class="copyright">&copy; 2026 IronPulse Fitness. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
